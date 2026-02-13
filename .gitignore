@@ -1,0 +1,11 @@
+# Node modules
+client/node_modules/
+server/node_modules/
+
+# Secrets
+server/.env
+.env
+
+# Build files
+client/dist/
+client/build/
